@@ -1,0 +1,37 @@
+# Godot 4 generated local cache & state
+.godot/
+
+# Exported builds & compressed distribution archives
+builds/
+deadshot-web/
+deadshot-web.zip
+*.zip
+*.rar
+*.pck
+*.wasm
+*.exe
+*.app
+*.dmg
+
+# Heavy design reference frames / non-source dev dumps
+game dev/
+
+# Document / report files (never upload)
+*.docx
+*.DOCX
+
+# Local pre-push review report
+GITHUB_PUSH_REVIEW.md
+
+# Environment & secrets
+.env
+.env.*
+
+# IDE / editor & OS files
+.vscode/
+.idea/
+.DS_Store
+**/.DS_Store
+*.log
+*.tmp
+*~

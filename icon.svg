@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#040814"/>
+    </linearGradient>
+    <linearGradient id="amberRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="bulletGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="48%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="copperTip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDBA74"/>
+      <stop offset="50%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dark obsidian tactical chamfered hex/badge frame -->
+  <rect width="256" height="256" rx="46" fill="url(#bgGrad)"/>
+  <polygon points="48,14 208,14 242,48 242,208 208,242 48,242 14,208 14,48" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="3"/>
+
+  <!-- Subtle corner reticle brackets -->
+  <path d="M28,64 L28,28 L64,28 M192,28 L228,28 L228,64 M228,192 L228,228 L192,228 M64,228 L28,228 L28,192" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linecap="square" opacity="0.85"/>
+
+  <!-- Glowing Amber Sniper Scope Reticle -->
+  <circle cx="128" cy="128" r="80" fill="#060D1A" fill-opacity="0.72" stroke="url(#amberRing)" stroke-width="10"/>
+  <circle cx="128" cy="128" r="62" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 10"/>
+  <circle cx="128" cy="128" r="40" fill="none" stroke="#FDE68A" stroke-opacity="0.7" stroke-width="2.5"/>
+
+  <!-- Stadia crosshairs + mil-dots -->
+  <line x1="128" y1="24" x2="128" y2="74" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round"/>
+  <line x1="128" y1="182" x2="128" y2="232" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round"/>
+  <line x1="24" y1="128" x2="78" y2="128" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round"/>
+  <line x1="178" y1="128" x2="232" y2="128" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="62" cy="128" r="4" fill="#38BDF8"/>
+  <circle cx="194" cy="128" r="4" fill="#38BDF8"/>
+
+  <!-- Gleaming 7.62mm Gold Sniper Bullet angled upward-right through center -->
+  <g transform="translate(128,128) rotate(36)">
+    <!-- Rim & Extractor Groove -->
+    <rect x="-15" y="42" width="30" height="8" rx="2" fill="#D97706" stroke="#78350F" stroke-width="1.5"/>
+    <rect x="-11" y="37" width="22" height="6" fill="#92400E"/>
+    <!-- Brass Case -->
+    <path d="M-13,38 L-13,-4 L-9,-14 L9,-14 L13,-4 L13,38 Z" fill="url(#bulletGold)" stroke="#FEF3C7" stroke-width="1.5"/>
+    <!-- Copper Ogive Tip -->
+    <path d="M-9,-14 C-9,-32 -4,-46 0,-54 C4,-46 9,-32 9,-14 Z" fill="url(#copperTip)" stroke="#FED7AA" stroke-width="1.2"/>
+    <!-- Specular shine -->
+    <line x1="-5" y1="-12" x2="-5" y2="34" stroke="#FFFBEB" stroke-width="2.5" stroke-linecap="round" opacity="0.72"/>
+  </g>
+
+  <!-- Crimson precision dot -->
+  <circle cx="128" cy="128" r="6.5" fill="#EF4444" stroke="#FEF2F2" stroke-width="2"/>
+</svg>
